@@ -34,7 +34,7 @@ Publications capture only part of how science progresses. Equally rewarding has 
 
 I’m grateful to the patients who participated, my first co-authors and everyone I’ve learnt from since. Some of the questions that made me pause came from scientists I mentor.
 
-In 2027, as we design each trial, I’d like us to ask: which findings would change our next decision?
+In 2027, I’d like us to keep asking, from translational research through clinical development: what do we still need to understand, and how would that change our next decision?
 
 I want to continue creating space for the scientists I work with and mentor to lead, listening to their aspirations, helping remove obstacles and supporting them in turning their ideas into meaningful contributions.
 
