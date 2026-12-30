@@ -24,6 +24,8 @@ I’m glad we published our exploratory work on immune cells in cerebrospinal fl
 
 Ten years after RNAontheBENCH, reproducibility still matters to me. I’m grateful to the team who built [our GxP-ready pipeline for single-cell and spatial data](https://doi.org/10.34133/csbj.0164) so others can reproduce and build on our work.
 
+Publications capture only part of how science progresses. Equally rewarding has been working across disciplines to challenge assumptions, shape clinical development strategies and influence decisions about which scientific questions to prioritise and what evidence we need to address them.
+
 ![A decade of asking questions together, 2016–2026](https://raw.githubusercontent.com/vd4mmind/vivekdas.github.io/main/assets/Research-timeline-2026.png)
 
 *Our research from 2016 to 2026, including conference abstracts and preprints.*
