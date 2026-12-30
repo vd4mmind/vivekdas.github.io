@@ -20,7 +20,7 @@ Our mechanistic and outcomes trials in diabetes and chronic kidney disease kept 
 
 With consortium colleagues, I’ve asked a similar question about AI: how much validation and human oversight does a particular decision warrant? That’s what drew me to the [joint FDA–EMA principles for good AI practice in drug development](https://www.ema.europa.eu/en/documents/other/guiding-principles-good-ai-practice-drug-development_en.pdf).
 
-I’m glad we published our exploratory work on immune cells in cerebrospinal fluid and Alzheimer’s biomarkers in *eBioMedicine*, including findings that didn’t support our hypotheses.
+Some of the most valuable lessons come from findings that challenge our hypotheses. Our exploratory work on immune cells in cerebrospinal fluid and Alzheimer’s disease biomarkers, published in *eBioMedicine*, reinforced for me the importance of connecting molecular observations with clinical outcomes and carrying these lessons into the design of future mechanistic trials.
 
 Ten years after RNAontheBENCH, reproducibility still matters to me. I’m grateful to the team who built [our GxP-ready pipeline for single-cell and spatial data](https://doi.org/10.34133/csbj.0164) so others can reproduce and build on our work.
 
