@@ -104,7 +104,7 @@ Consortium and collaborations I am/have been part of:
 
 - Multiomics Latent Embedding model using Autoencoders [neuroMDAVIS](https://github.com/shallowlearner93/NeuroMDAVIS)
   
-- Multiomics Feature Extraction model using Autoencoders [multOmicsIntegration](https://github.com/vd4mmind/multiOmicsIntegration)
+- Multiomics Feature Extraction model using Autoencoders [multOmicsIntegration](https://github.com/vivekdas87/multiOmicsIntegration)
 
 - Single Cell Multiomics integration model [UMINT](https://github.com/deeplearner87/UMINT)
 
@@ -112,7 +112,8 @@ Consortium and collaborations I am/have been part of:
 
 - Single Cell Multiomics integration and feature selection [UMINT-FS](https://github.com/shallowlearner93/UMINT-FS)
 
-- Metabolomics feature selection [plantmetaBolGCMS](https://github.com/vd4mmind/plantmetaBolGCMS)
+- Metabolomics feature selection [plantmetaBolGCMS](https://github.com/vivekdas87/plantmetaBolGCMS)
+
 
 ## Board Member
 
