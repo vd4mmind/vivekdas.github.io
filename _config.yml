@@ -6,3 +6,4 @@ theme: jekyll-theme-minimal
 url: "https://vivekdas87.github.io"
 baseurl: ""
 timezone: Europe/Copenhagen
+future: false
