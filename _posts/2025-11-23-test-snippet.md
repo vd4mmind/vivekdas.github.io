@@ -13,7 +13,7 @@ It is a comprehensive dashboard for visualizing clinical trial biomarker data an
 
 You can find it [here](https://biotrial-analytics-334146290048.us-west1.run.app/) with all relevant details.
 
-[GitHub link](https://github.com/vd4mmind/BioTrial-Analytics) in case anyone wants to collaborate &#x1F91D; &#x1F60A; &#x1F465;
+[GitHub link](https://github.com/vivekdas87/BioTrial-Analytics) in case anyone wants to collaborate &#x1F91D; &#x1F60A; &#x1F465;
 
 
 
