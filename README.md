@@ -30,7 +30,7 @@ I operate at the intersection of science, data, and decision-making, with a focu
 
 ## Musings
 
-[Check out my Blog Snippets →](https://vd4mmind.github.io/vivekdas.github.io/blog/)
+[Check out my Blog Snippets →](https://vivekdas87.github.io/blog/)
 
 ## Publications
 
