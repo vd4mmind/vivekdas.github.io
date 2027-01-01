@@ -18,7 +18,7 @@ Some of the most valuable lessons come from findings that challenge our hypothes
 
 Publications capture only part of how science progresses. Equally rewarding has been working across disciplines to challenge assumptions, shape clinical development strategies and influence decisions about which scientific questions to prioritise and what evidence we need to address them.
 
-![A decade of asking questions together, 2016–2026](https://vivekdas87.github.io/assets/Research-timeline-2026.png))
+![A decade of asking questions together, 2016–2026](https://vivekdas87.github.io/assets/Research-timeline-2026.png)
 
 *Our research from 2016 to 2026, including conference abstracts and preprints.*
 
